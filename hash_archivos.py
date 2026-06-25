@@ -6,8 +6,8 @@ def calcular_hash(texto):
     return md5, sha256
 
 def ejecutar():
-    contenido_original = "Arquitectura y Sistemas 2025"
-    contenido_modificado = "Arquitectura y Sistemas 2025 "
+    contenido_original = "Arquitectura y Sistemas 2026"
+    contenido_modificado = "Arquitectura y Sistemas 2027"
 
     print("  Archivo ORIGINAL:")
     print(f"  Contenido: '{contenido_original}'")
